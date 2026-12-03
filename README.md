@@ -8,8 +8,8 @@ Four Shared Folders on The Network: <br/>
 <img src="https://i.imgur.com/E8SykYS.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-User Provisioning:  <br/>
-<img src="https://i.imgur.com/eMjah8l.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Sharing a Folder Over the Network:  <br/>
+<img src="https://i.imgur.com/dmf1wTP.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 User Account Properties: <br/>
