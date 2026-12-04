@@ -12,8 +12,8 @@ Sharing Admin Security Group (GG_Admin) Folder Over a Network:  <br/>
 <img src="https://i.imgur.com/dmf1wTP.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-User Account Properties: <br/>
-<img src="https://i.imgur.com/y2Kj8aI.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Configuring NTFS Permissions on Admin Folder: <br/>
+<img src="https://i.imgur.com/2AGx6nK.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 Setting an Initial Password and Requiring a Password Change at Next Logon:  <br/>
