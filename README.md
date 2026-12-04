@@ -16,11 +16,11 @@ Configuring NTFS Permissions on Admin Folder: <br/>
 <img src="https://i.imgur.com/2AGx6nK.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Test Access Using Windows 10 Domain Client:  <br/>
-<img src="https://i.imgur.com/2AGx6nK.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Test Access Granted Using Windows 10 Domain Client:  <br/>
+<img src="https://i.imgur.com/UMW9SJi.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-First Logon Password Change For User:  <br/>
+Confirmation Test That Unauthorized Departments Cannot Access Other Departmental Folder:  <br/>
 <img src="https://i.imgur.com/s6S9RZk.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
