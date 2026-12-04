@@ -8,7 +8,7 @@ Four Shared Folders on The Network: <br/>
 <img src="https://i.imgur.com/E8SykYS.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Sharing a Folder Over the Network:  <br/>
+Sharing Admin Security Group (GG_Admin) Folder Over a Network:  <br/>
 <img src="https://i.imgur.com/dmf1wTP.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
