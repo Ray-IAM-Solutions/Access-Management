@@ -21,7 +21,7 @@ Test Access Granted Using Windows 10 Domain Client:  <br/>
 <br />
 <br />
 Confirmation Test That Unauthorized Departments Cannot Access Other Departmental Folder:  <br/>
-<img src="https://i.imgur.com/s6S9RZk.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/Afe3QvF.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 Creating Departmental Security Groups:  <br/>
