@@ -24,12 +24,6 @@ Confirmation Test That Unauthorized Departments Cannot Access Other Departmental
 <img src="https://i.imgur.com/Afe3QvF.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Creating Departmental Security Groups:  <br/>
-<img src="https://i.imgur.com/XDijUfy.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-<br />
-<br />
-Adding an Employee to the IT Security Group:  <br/>
-<img src="https://i.imgur.com/TvYWPSX.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 
 <!--
