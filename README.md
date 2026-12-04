@@ -16,8 +16,8 @@ Configuring NTFS Permissions on Admin Folder: <br/>
 <img src="https://i.imgur.com/2AGx6nK.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Setting an Initial Password and Requiring a Password Change at Next Logon:  <br/>
-<img src="https://i.imgur.com/mL480l5.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Test Access Using Windows 10 Domain Client:  <br/>
+<img src="https://i.imgur.com/2AGx6nK.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 First Logon Password Change For User:  <br/>
